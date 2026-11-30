@@ -1,13 +1,7 @@
 const mongoose = require("mongoose");
 
-mongoose.connect(
-  "mongodb+srv://amanefuji0458_db_user:zPXRdIc8Tax3J6Bu@kazuarena.alz9nlr.mongodb.net/kazuarena?retryWrites=true&w=majority"
-);
+mongoose.connect(process.env.MONGODB_URI)
+  .then(() => console.log("MongoDB Connected"))
+  .catch(err => console.log("MongoDB Error:", err.message));
 
-mongoose.connection.on("connected", () => {
-  console.log("✅ MongoDB Connected");
-});
-
-mongoose.connection.on("error", (err) => {
-  console.log("❌ MongoDB Error:", err.message);
-});
+module.exports = mongoose;
