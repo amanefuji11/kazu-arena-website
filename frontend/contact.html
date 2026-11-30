@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f3ff"><title>Contact | KAZU ARENA</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages.css"></head><body>
+<header class="nav wrap"><a class="brand" href="index.html"><span class="brand-mark">K</span><span>KAZU ARENA<small>PLAY • CONNECT • COMPETE</small></span></a>
+<nav class="page-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+
+<main class="inner-page wrap"><section class="panel"><p class="eyebrow">GET IN TOUCH</p><h1>Contact KAZU ARENA</h1>
+<p>This is a front-end contact form template. Connect it to a trusted email or backend service before using it publicly.</p>
+<form id="contact-form"><div class="form-field"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div>
+<div class="form-field"><label for="email">Email</label><input id="email" type="email" required placeholder="Enter your email"></div>
+<div class="form-field"><label for="message">Message</label><textarea id="message" required placeholder="Write your message"></textarea></div>
+<button class="page-btn" type="submit">Send message</button></form><p id="contact-status" role="status"></p>
+</section></main><script>document.getElementById('contact-form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('contact-status').textContent='Form UI is ready. Connect a backend endpoint to deliver messages.'})</script>
+<footer class="wrap" style="padding:30px 0;color:#746b86">KAZU ARENA · Independent community concept.</footer></body></html>

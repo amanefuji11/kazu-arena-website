@@ -1,0 +1,28 @@
+website/
+├── frontend/
+│   ├── index.html
+│   ├── about.html
+│   ├── contact.html
+│   ├── css/
+│   │   ├── style.css
+│   │   └── pages.css
+│   └── js/
+│       └── main.js
+├── admin/
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── products.html
+│   ├── users.html
+│   └── admin.css
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── routes/
+│   │   └── index.js
+│   ├── controllers/
+│   │   └── healthController.js
+│   └── models/
+│       └── README.md
+└── database/
+    ├── README.md
+    └── schema.sql

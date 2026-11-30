@@ -1,0 +1,2 @@
+-- KAZU ARENA starter schema placeholder.
+-- Add tables and migrations here after selecting a database.

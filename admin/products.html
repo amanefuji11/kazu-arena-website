@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Content | KAZU ARENA Admin</title><link rel="stylesheet" href="admin.css"></head><body><div class="layout">
+<aside class="side"><div class="logo">KAZU ARENA<br><small>OWNER STUDIO</small></div>
+<a href="dashboard.html">Dashboard</a><a href="products.html">Content / Matches</a><a href="users.html">Community Users</a><a href="../frontend/index.html">View Website</a></aside><main>
+
+<div class="top"><div><h1>Content / Matches</h1><div class="muted">Editable admin page template</div></div></div>
+<div class="card"><h2>Add content item</h2><form id="item-form"><label>Title</label><input id="item-title" required placeholder="Enter title"><label>Description</label><textarea id="item-desc" placeholder="Enter description"></textarea><button>Add item</button></form><p id="item-note" class="muted">This demo stores nothing permanently.</p></div>
+<div class="card"><h2>Items</h2><ul id="items"></ul></div><script>document.getElementById('item-form').addEventListener('submit',e=>{e.preventDefault();const li=document.createElement('li');li.textContent=document.getElementById('item-title').value+' — '+document.getElementById('item-desc').value;document.getElementById('items').appendChild(li);document.getElementById('item-note').textContent='Preview item added in this browser page only.';e.target.reset()})</script>
+</main></div></body></html>
