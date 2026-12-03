@@ -1,7 +1,12 @@
 const mongoose = require("mongoose");
 
-mongoose.connect(process.env.MONGODB_URI)
-  .then(() => console.log("MongoDB Connected"))
-  .catch(err => console.log("MongoDB Error:", err.message));
+const connectDB = mongoose.connect(process.env.MONGODB_URI)
+  .then(() => {
+    console.log("MongoDB Connected");
+  })
+  .catch((error) => {
+    console.error("MongoDB Error:", error.message);
+    throw error;
+  });
 
-module.exports = mongoose;
+module.exports = connectDB;
