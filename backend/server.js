@@ -6,6 +6,7 @@ const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
 app.use('/api', require('./routes'));
+app.use('/api/matches', require('./routes/matches'));
 
 app.use('/api', require('./routes/contact'));
 app.get('/', (_req, res) => {
