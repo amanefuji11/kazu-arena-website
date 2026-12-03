@@ -1,3 +1,4 @@
+
 const express = require("express");
 const router = express.Router();
 const Match = require("../models/Match");
@@ -8,7 +9,11 @@ router.get("/", async (req, res) => {
     const matches = await Match.find().sort({ createdAt: -1 });
     res.json({ success: true, matches });
   } catch (error) {
-    res.status(500).json({ success: false, message: "Failed to fetch matches" });
+    console.error("MATCH FETCH ERROR:", error);
+    res.status(500).json({
+      success: false,
+      message: "Failed to fetch matches"
+    });
   }
 });
 
@@ -29,7 +34,11 @@ router.post("/", async (req, res) => {
 
     res.status(201).json({ success: true, match });
   } catch (error) {
-    res.status(400).json({ success: false, message: "Invalid match details" });
+    console.error("MATCH CREATE ERROR:", error);
+    res.status(400).json({
+      success: false,
+      message: "Invalid match details"
+    });
   }
 });
 
